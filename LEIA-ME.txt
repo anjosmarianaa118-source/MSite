@@ -1,0 +1,23 @@
+MSite — Protótipo demonstrativo
+
+Como abrir:
+1. Extrai a pasta MSite.
+2. Abre o ficheiro index.html num navegador atualizado (Chrome, Edge, Firefox, etc.).
+3. Também podes abrir no Android através de um navegador, depois de colocares os ficheiros num alojamento web.
+
+Incluído:
+- Layout responsivo para PC e telemóvel.
+- Navegação: Início, Meu Perfil, Amigos, Chat, Jogos, Pets, Conquistas, Staff/Ajuda e Definições.
+- Idiomas: Português (Portugal), Português (Brasil), Inglês, Espanhol e Francês.
+- Inventário com roupas, pets, acessórios e fundos.
+- Sugestão de qualquer jogo.
+- Comandos de demonstração @ping reviver chat, @ping jogos e @ping conquistas.
+- Pedido de permissão de notificações do navegador.
+- Área visual de Staff e indicação de chat privado de Staff.
+
+IMPORTANTE:
+Este é um protótipo front-end. O chat e os pings são locais e não chegam a outros utilizadores.
+Não cria contas reais, não envia emails/códigos de recuperação e não guarda palavras-passe.
+O chat privado da Staff, amigos, notificações entre utilizadores, conquistas reais e sincronização
+de perfis precisam de backend, base de dados, autenticação segura e moderação.
+Não introduzas palavras-passe reais neste protótipo.
